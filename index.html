@@ -19,6 +19,11 @@
     .trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0}.trust-row{display:flex;justify-content:space-around;gap:20px;flex-wrap:wrap;color:#657268;font-size:12px;font-weight:600}.trust-row span{display:flex;align-items:center;gap:8px}.trust b{color:var(--sage);font-size:17px}
     section{padding:76px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 34px}.section-head h2{font-size:clamp(32px,4vw,45px);margin:12px 0}.section-head p{color:var(--muted);font-size:14px}.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.category{background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:.25s}.category:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.category img{width:100%;height:190px;object-fit:cover;display:block}.cat-body{padding:18px}.cat-body small{color:var(--sage);font-size:10px;text-transform:uppercase;letter-spacing:.13em;font-weight:700}.cat-body h3{font-family:'Playfair Display',serif;font-size:21px;color:var(--forest);margin:6px 0}.cat-body p{font-size:12px;color:var(--muted);margin:0}
 
+    .black-friday-section{background:#fffefa;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .black-friday-heading{display:flex;align-items:center;justify-content:center;gap:11px;color:#111}
+    .black-friday-icon{width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;background:#111;color:#fff;border-radius:50%;font-size:18px;line-height:1}
+    .black-friday-heading h2{color:#111;margin:0}
+    .black-friday-tag{display:inline-flex;align-items:center;gap:6px;background:#111;color:#fff;border-radius:999px;padding:6px 11px;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
     .product-section{background:#fbfaf6}
     .product-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
     .product-card{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 8px 24px rgba(42,61,48,.05)}
@@ -48,7 +53,7 @@
   <div class="affiliate-top">As an Amazon Associate I earn from qualifying purchases.</div>
   <header><div class="wrap nav">
     <a class="brand-lockup" href="#" aria-label="Pawfolk home"><img class="brand-logo" src="pawfolk-everything-for-your-pets.png" alt="Pawfolk – everything for your pets"></a>
-    <nav class="navlinks" aria-label="Main navigation"><a href="#categories">Shop by category</a><a href="#our-picks">Our approach</a><a href="#guides">Pet guides</a><a class="nav-cta" href="#categories">Explore finds ↗</a></nav>
+    <nav class="navlinks" aria-label="Main navigation"><a href="#black-friday">Black Friday</a><a href="#categories">Shop by category</a><a href="#our-picks">Our approach</a><a href="#guides">Pet guides</a><a class="nav-cta" href="#categories">Explore finds ↗</a></nav>
   </div></header>
   <main>
     <section class="hero"><div class="wrap hero-grid">
@@ -60,6 +65,21 @@
       <div class="hero-photo"><img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=1200&q=85" alt="Happy dog enjoying a relaxed moment at home" onerror="this.src='https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=1200&q=85'"><div class="photo-chip">Made for the love they give. ♡</div></div>
     </div></section>
     <div class="trust"><div class="wrap trust-row"><span><b>♡</b> Pet-parent approved inspiration</span><span><b>✳</b> Useful everyday essentials</span><span><b>⌂</b> Comfort for paws & people</span></div></div>
+    <section class="black-friday-section" id="black-friday"><div class="wrap">
+      <div class="section-head"><span class="black-friday-tag">Black Friday deals</span><div class="black-friday-heading"><span class="black-friday-icon" aria-hidden="true">★</span><h2>Black Friday</h2></div><p>Limited-time offers on selected pet essentials. Check Amazon for the latest price and availability.</p></div>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-gallery" aria-label="COOYOO Dog Seat Belt product images"><img src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71sTvzJAPzL._AC_SL1500_.jpg" alt="COOYOO Dog Seat Belt product view 1" loading="lazy"><img src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81AcaFmWlKL._AC_SL1500_.jpg" alt="COOYOO Dog Seat Belt product view 2" loading="lazy"></div>
+          <div class="product-info"><span class="product-label">Black Friday · Dog Travel</span><h3>COOYOO Dog Seat Belt – 3-Piece Set</h3><p>Adjustable, retractable dog car seat belt set designed to help secure your dog during vehicle travel.</p><a class="btn" href="https://link.amazon/B067BUvzT" target="_blank" rel="sponsored noopener">View Black Friday deal ↗</a></div>
+        </article>
+        <article class="product-card">
+          <div class="product-art" aria-hidden="true">🐈</div>
+          <div class="product-info"><span class="product-label">Black Friday · Cat Play</span><h3>Tempcore 3-Way Collapsible Cat Tunnel</h3><p>Three-way collapsible play tunnel with peek holes and a toy ball for indoor cats and kittens.</p><a class="btn" href="https://link.amazon/B0evmPV7Z" target="_blank" rel="sponsored noopener">View Black Friday deal ↗</a></div>
+        </article>
+      </div>
+      <p class="disclosure" style="text-align:center;margin-top:18px">Black Friday offers can change or end at any time. Confirm the deal on Amazon before purchasing.</p>
+    </div></section>
+
     <section id="categories"><div class="wrap"><div class="section-head"><span class="eyebrow">Find their favourites</span><h2>Good things for every kind of pet</h2><p>Explore our growing collections of practical essentials and little joys for life with dogs and cats.</p></div>
       <div class="categories">
         <a class="category" data-search="dog toys leash harness beds" href="#"><img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=700&q=80" alt="Dog looking happily at the camera"><div class="cat-body"><small>For your best friend</small><h3>Dog Essentials</h3><p>Walks, playtime, comfort and everyday must-haves.</p></div></a>
