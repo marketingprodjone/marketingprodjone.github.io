@@ -1,2 +1,2 @@
-# marketingprodjone.github.io
-Affiliate and Digital Marketing / Amazon / Pinterest 
+# pawfolk.github.io 
+Amazon Associate  
