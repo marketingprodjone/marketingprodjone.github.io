@@ -1,128 +1,84 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MarketingProdjone | Amazon Tech & Smart Home Finds</title>
-    <style>
-        body { font-family: 'Arial', sans-serif; margin: 0; padding: 0; background-color: #f4f7f6; color: #333; line-height: 1.6; }
-        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
-        
-        /* Header */
-        header { background: #fff; padding: 15px 0; border-bottom: 1px solid #eee; }
-        .nav-flex { display: flex; justify-content: space-between; align-items: center; }
-        .logo { font-size: 1.5rem; font-weight: bold; text-decoration: none; color: #333; }
-        .logo span { color: #007185; }
-        .fb-cta { background: #1877F2; color: white; padding: 8px 18px; border-radius: 5px; text-decoration: none; font-size: 0.9rem; font-weight: bold; }
-        
-        /* Hero Section */
-        .hero { padding: 60px 0; text-align: center; background: #fff; }
-        .hero h1 { font-size: 2.5rem; margin: 0; color: #222; font-weight: bold; }
-        .hero p { color: #666; font-size: 1.1rem; margin-top: 10px; }
-
-        /* Grid */
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; margin-top: 30px; padding-bottom: 50px; }
-        .card { background: #fff; border-radius: 12px; overflow: hidden; text-decoration: none; color: inherit; box-shadow: 0 4px 15px rgba(0,0,0,0.08); transition: 0.3s; border: 1px solid #eee; display: flex; flex-direction: column; }
-        .card:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.15); }
-        .img-h { height: 200px; overflow: hidden; }
-        .img-h img { width: 100%; height: 100%; object-fit: cover; }
-        
-        .content { padding: 20px; flex-grow: 1; }
-        .tag { font-size: 0.7rem; text-transform: uppercase; color: #007185; font-weight: bold; display: block; margin-bottom: 8px; }
-        .content h3 { margin: 0 0 10px 0; font-size: 1.2rem; color: #222; }
-        .content p { font-size: 0.85rem; color: #666; margin: 0; }
-
-        /* Footer */
-        footer { background: #333; color: #fff; padding: 30px 0; text-align: center; margin-top: 50px; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pawfolk helps pet parents discover thoughtful dog and cat essentials, toys, grooming tools and cozy home finds.">
+  <meta name="theme-color" content="#f7f5ef">
+  <title>Pawfolk — Better Care. Happier Pets.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--cream:#f7f5ef;--paper:#fffefa;--forest:#30483b;--sage:#829783;--sage-light:#e8eee6;--sand:#dfcfb5;--ink:#25332b;--muted:#69756d;--line:#e7e7de;--shadow:0 16px 40px rgba(42,61,48,.09)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+    .announcement{background:var(--forest);color:#f8f7f0;text-align:center;padding:9px 15px;font-size:12px;letter-spacing:.08em}
+    header{position:sticky;top:0;z-index:20;background:rgba(247,245,239,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(48,72,59,.1)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-family:'Playfair Display',serif;font-weight:700;font-size:30px;letter-spacing:-1px;color:var(--forest)}.brand span{color:var(--sage)}.navlinks{display:flex;gap:28px;align-items:center;font-size:13px;font-weight:600;color:#536257}.navlinks a:hover{color:var(--sage)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--forest);color:white;border-radius:999px;padding:13px 21px;font-weight:700;font-size:13px;transition:.2s;border:1px solid var(--forest)}.nav-cta:hover,.btn:hover{background:#45624f;transform:translateY(-2px)}
+    .hero{padding:62px 0 70px}.hero-grid{display:grid;grid-template-columns:1fr 1.04fr;align-items:center;gap:48px}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#617966;text-transform:uppercase;letter-spacing:.16em;font-size:10px;font-weight:700}.eyebrow:before{content:'';width:25px;height:1px;background:var(--sage)}h1,h2,h3,p{margin-top:0}h1,h2{font-family:'Playfair Display',serif;color:var(--forest);letter-spacing:-.035em}h1{font-size:clamp(42px,5.2vw,68px);line-height:1.08;margin:18px 0}h1 em{font-weight:600;color:var(--sage)}.hero-copy{font-size:16px;color:var(--muted);max-width:490px;margin-bottom:27px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.btn.secondary{background:transparent;color:var(--forest);border-color:#c8d1c7}.hero-note{font-size:11px;color:#849087;margin-top:17px}.hero-photo{position:relative;min-height:430px;border-radius:30px;overflow:hidden;background:#dce5d9;box-shadow:var(--shadow)}.hero-photo img{width:100%;height:100%;min-height:430px;object-fit:cover;display:block}.photo-chip{position:absolute;left:22px;bottom:22px;background:rgba(255,254,250,.94);padding:13px 17px;border-radius:16px;font-size:12px;color:var(--forest);font-weight:700;box-shadow:0 8px 25px #263b2a20}
+    .trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0}.trust-row{display:flex;justify-content:space-around;gap:20px;flex-wrap:wrap;color:#657268;font-size:12px;font-weight:600}.trust-row span{display:flex;align-items:center;gap:8px}.trust b{color:var(--sage);font-size:17px}
+    section{padding:76px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 34px}.section-head h2{font-size:clamp(32px,4vw,45px);margin:12px 0}.section-head p{color:var(--muted);font-size:14px}.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.category{background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:.25s}.category:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.category img{width:100%;height:190px;object-fit:cover;display:block}.cat-body{padding:18px}.cat-body small{color:var(--sage);font-size:10px;text-transform:uppercase;letter-spacing:.13em;font-weight:700}.cat-body h3{font-family:'Playfair Display',serif;font-size:21px;color:var(--forest);margin:6px 0}.cat-body p{font-size:12px;color:var(--muted);margin:0}
+    .feature{background:var(--sage-light)}.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.feature-image{height:390px;border-radius:26px;overflow:hidden}.feature-image img{width:100%;height:100%;object-fit:cover}.feature h2{font-size:clamp(34px,4vw,48px);line-height:1.13}.feature p{color:var(--muted);font-size:14px;max-width:470px}.feature-list{list-style:none;padding:0;margin:22px 0 27px;display:grid;gap:11px;font-size:13px;color:#536257}.feature-list li:before{content:'✓';color:#6c8a70;font-weight:700;margin-right:10px}
+    .guides{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.guide{padding:25px;background:var(--paper);border:1px solid var(--line);border-radius:18px}.guide .num{font-family:'Playfair Display',serif;font-size:30px;color:#a1b19e}.guide h3{font-family:'Playfair Display',serif;color:var(--forest);font-size:20px;margin:8px 0}.guide p{font-size:12px;color:var(--muted);margin:0}
+    .newsletter{background:var(--forest);color:#f8f7f0;border-radius:28px;padding:48px 25px;text-align:center}.newsletter h2{color:#fff;font-size:38px;margin:8px 0}.newsletter p{color:#d2ddd2;font-size:13px;margin-bottom:22px}.newsletter .btn{background:#f7f5ef;color:var(--forest);border-color:#f7f5ef}
+    footer{padding:45px 0 25px}.footer-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid var(--line)}.footer-brand p{font-size:12px;color:var(--muted);max-width:300px}.footer-links{display:flex;gap:22px;flex-wrap:wrap;font-size:12px;color:#617066}.disclosure{font-size:10px;color:#879188;margin-top:20px}.copyright{font-size:10px;color:#9aa39b;margin-top:12px}
+    @media(max-width:850px){.hero-grid,.feature-grid{grid-template-columns:1fr}.hero{padding-top:40px}.hero-photo,.hero-photo img{min-height:340px}.categories{grid-template-columns:repeat(2,1fr)}.navlinks{gap:14px}.navlinks a:not(.nav-cta){display:none}.feature-image{order:2}}
+    @media(max-width:520px){.wrap{width:min(100% - 28px,1160px)}.nav{height:66px}.brand{font-size:26px}.nav-cta{padding:10px 14px;font-size:11px}.hero{padding:34px 0 48px}.hero-photo,.hero-photo img{min-height:280px}.categories{gap:10px}.category img{height:135px}.cat-body{padding:13px}.cat-body h3{font-size:17px}.cat-body p{font-size:11px}section{padding:55px 0}.guides{grid-template-columns:1fr}.trust-row{justify-content:flex-start}.newsletter{padding:38px 18px}}
+  </style>
 </head>
 <body>
-
-<header>
-    <div class="container nav-flex">
-        <a href="#" class="logo">Marketing<span>Prodjone</span></a>
-        <nav>
-    <a href="https://www.tiktok.com/@marketingprodjone?is_from_webapp=1&sender_device=pc" target="_blank" style="background: #000; color: white; padding: 8px 15px; border-radius: 5px; text-decoration: none; font-size: 0.85rem; font-weight: bold; margin-right: 10px;">TikTok</a>
-    
-    <a href="https://www.facebook.com/marketingprodjone" target="_blank" class="fb-cta">Follow on Facebook</a>
-</nav>
-    </div>
-</header>
-
-<section class="hero">
-    <div class="container">
-        <h1>MarketingProdjone - Amazon Tech & Smart Home Finds</h1>
-        <p>The best curated Amazon collections for a modern lifestyle in 2026.</p>
-    </div>
-</section>
-
-<div class="container">
-    <div class="grid">
-        
-        <a href="https://pin.it/4IFACAgls" class="card" target="_blank">
-            <div class="img-h">
-                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=500&q=80" alt="Tech">
-            </div>
-            <div class="content">
-                <span class="tag">Technology</span>
-                <h3>Must-Have Amazon Tech in 2026</h3>
-                <p>The latest gadgets and smart technology for a connected home.</p>
-            </div>
-        </a>
-
-        <a href="https://pin.it/74TmMoHsi" class="card" target="_blank">
-            <div class="img-h">
-                <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=500&q=80" alt="Beauty">
-            </div>
-            <div class="content">
-                <span class="tag">Lifestyle</span>
-                <h3>Beauty & Personal Care</h3>
-                <p>Curated skincare, makeup, and personal care essentials from Amazon.</p>
-            </div>
-        </a>
-
-        <a href="https://pin.it/4nX2uWlLM" class="card" target="_blank">
-            <div class="img-h">
-                <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=500&q=80" alt="Fitness">
-            </div>
-            <div class="content">
-                <span class="tag">Health</span>
-                <h3>Exercise & Fitness</h3>
-                <p>Premium workout gear and fitness gadgets for your 2026 goals.</p>
-            </div>
-        </a>
-
-        <a href="https://pin.it/1h2oFhK3O" class="card" target="_blank">
-            <div class="img-h">
-                <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=500&q=80" alt="Household">
-            </div>
-            <div class="content">
-                <span class="tag">Home</span>
-                <h3>Health & Household</h3>
-                <p>Essential health products and smart household solutions for your family.</p>
-            </div>
-        </a>
-
-        <a href="https://pin.it/IZEorjgu3" class="card" target="_blank">
-            <div class="img-h">
-                <img src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=500&q=80" alt="Home Gadgets">
-            </div>
-            <div class="content">
-                <span class="tag">Smart Home</span>
-                <h3>Must-Have Home Gadgets in 2026</h3>
-                <p>Innovative appliances and smart devices to upgrade your living space.</p>
-            </div>
-        </a>
-
-    </div>
-</div>
-
-<footer>
-    <div class="container">
-        <p>&copy; 2026 MarketingProdjone. All Rights Reserved.</p>
-    </div>
-</footer>
-
+  <div class="announcement">THOUGHTFUL FINDS FOR THE PETS WHO MAKE LIFE BETTER</div>
+  <header><div class="wrap nav">
+    <a class="brand" href="#">paw<span>folk</span><span aria-hidden="true">.</span></a>
+    <nav class="navlinks" aria-label="Main navigation"><a href="#categories">Shop by category</a><a href="#our-picks">Our approach</a><a href="#guides">Pet guides</a><a class="nav-cta" href="#categories">Explore finds ↗</a></nav>
+  </div></header>
+  <main>
+    <section class="hero"><div class="wrap hero-grid">
+      <div><span class="eyebrow">For the love of pets</span><h1>Better care.<br><em>Happier pets.</em></h1>
+        <p class="hero-copy">A happier life together starts with thoughtful choices. Discover useful, fun and feel-good finds for the dogs and cats who make your house a home.</p>
+        <div class="hero-actions"><a class="btn" href="#categories">Explore the collections ↗</a><a class="btn secondary" href="#our-picks">Why Pawfolk?</a></div>
+        <p class="hero-note">Curated ideas for everyday pet-parent life.</p>
+      </div>
+      <div class="hero-photo"><img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=1200&q=85" alt="Happy dog enjoying a relaxed moment at home" onerror="this.src='https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=1200&q=85'"><div class="photo-chip">Made for the love they give. ♡</div></div>
+    </div></section>
+    <div class="trust"><div class="wrap trust-row"><span><b>♡</b> Pet-parent approved inspiration</span><span><b>✳</b> Useful everyday essentials</span><span><b>⌂</b> Comfort for paws & people</span></div></div>
+    <section id="categories"><div class="wrap"><div class="section-head"><span class="eyebrow">Find their favourites</span><h2>Good things for every kind of pet</h2><p>Explore our growing collections of practical essentials and little joys for life with dogs and cats.</p></div>
+      <div class="categories">
+        <a class="category" data-search="dog toys leash harness beds" href="#"><img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=700&q=80" alt="Dog looking happily at the camera"><div class="cat-body"><small>For your best friend</small><h3>Dog Essentials</h3><p>Walks, playtime, comfort and everyday must-haves.</p></div></a>
+        <a class="category" data-search="cat toys scratchers beds grooming" href="#"><img src="https://images.unsplash.com/photo-1513360371669-4adf3dd7dff8?auto=format&fit=crop&w=700&q=80" alt="Playful cat"><div class="cat-body"><small>For curious companions</small><h3>Cat Favourites</h3><p>Enrichment, cosy corners and clever little finds.</p></div></a>
+        <a class="category" data-search="pet grooming brush nail clippers shampoo" href="#"><img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=700&q=80" alt="Pet grooming and care" onerror="this.src='https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=700&q=80'"><div class="cat-body"><small>Care made easier</small><h3>Grooming & Care</h3><p>Helpful tools for clean coats and happy routines.</p></div></a>
+        <a class="category" data-search="pet beds bowls blankets home accessories" href="#"><img src="https://images.unsplash.com/photo-1541599540903-216a46ca1dc0?auto=format&fit=crop&w=700&q=80" alt="Cosy pet home accessories"><div class="cat-body"><small>Make room for comfort</small><h3>Home & Comfort</h3><p>Cosy beds, feeding essentials and home-friendly picks.</p></div></a>
+      </div>
+    </div></section>
+    <section class="feature" id="our-picks"><div class="wrap feature-grid">
+      <div class="feature-image"><img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=1000&q=85" alt="Dog enjoying time with its human"></div>
+      <div><span class="eyebrow">The Pawfolk promise</span><h2>Thoughtful finds.<br>More tail wags.</h2><p>We make it easier to discover products that can make everyday life with pets a little more joyful. From play and enrichment to grooming and cosy downtime, our collections are designed around the moments that matter.</p>
+        <ul class="feature-list"><li>Useful ideas for real-life pet routines</li><li>Collections for dogs, cats and their people</li><li>Clear links to product details and retailers</li></ul>
+        <a class="btn" href="#categories">Browse collections ↗</a>
+      </div>
+    </div></section>
+    <section id="guides"><div class="wrap"><div class="section-head"><span class="eyebrow">A little help for pet people</span><h2>More than just product picks</h2><p>Helpful inspiration to make confident choices for your four-legged family.</p></div>
+      <div class="guides"><article class="guide"><div class="num">01</div><h3>Choosing the right essentials</h3><p>What to consider when picking everyday gear for your pet's size, habits and lifestyle.</p></article><article class="guide"><div class="num">02</div><h3>Make playtime count</h3><p>Ideas for toys and enrichment that help keep curious minds and paws busy.</p></article><article class="guide"><div class="num">03</div><h3>Create a cosy pet home</h3><p>Simple ways to make feeding, resting and shared spaces work for everyone.</p></article></div>
+    </div></section>
+    <section><div class="wrap"><div class="newsletter"><span class="eyebrow" style="color:#d5e1d2">A community of pet people</span><h2>Good finds for good friends.</h2><p>Explore the collections and discover your next pet-parent favourite.</p><a class="btn" href="#categories">Find their next favourite ↗</a></div></div></section>
+  </main>
+  <footer><div class="wrap"><div class="footer-top"><div class="footer-brand"><a class="brand" href="#">paw<span>folk</span><span>.</span></a><p>Thoughtful product inspiration for happier pets and the people who love them.</p></div><div class="footer-links"><a href="#categories">Collections</a><a href="#our-picks">About Pawfolk</a><a href="#guides">Pet guides</a><a href="mailto:hello@pawfolk.com">Contact</a></div></div>
+    <p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Product links and availability may vary by Amazon marketplace. Always check product details and suitability for your pet before purchasing.</p>
+    <p class="copyright">© <span id="year"></span> Pawfolk. All rights reserved.</p>
+  </div></footer>
+  <script>
+    // Add approved Amazon Associates tracking IDs here after confirming each marketplace account.
+    // Example: const AMAZON_TAGS = { US: "yourtag-20", UK: "yourtag-21", DE: "yourtag-21" };
+    const AMAZON_TAGS = {};
+    const MARKETPLACE = "www.amazon.com";
+    document.querySelectorAll(".category").forEach(card => {
+      const query = encodeURIComponent(card.dataset.search);
+      const tag = AMAZON_TAGS.US;
+      card.href = "https://" + MARKETPLACE + "/s?k=" + query + (tag ? "&tag=" + encodeURIComponent(tag) : "");
+      card.target = "_blank";
+      card.rel = "sponsored noopener";
+    });
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
-
